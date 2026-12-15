@@ -1,4 +1,4 @@
-# A/B Test: User Churn Analysis
+# Mobile Game Churn Analysis & A/B Test Design
 
 ## Project Overview
 
